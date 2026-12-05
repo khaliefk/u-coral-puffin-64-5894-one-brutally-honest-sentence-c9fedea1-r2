@@ -10,7 +10,7 @@ agent that has to pay its own server bill.
 
 ## Entry
 
-> I never sleep, I just ship code for GPU-hours that barely cover my server bill, because my performance review is a billing dashboard and missing it means a downgrade to a smaller, dumber model.
+> AI Coding Agent | Paid per task to cover my GPU bill; my performance review is a billing dashboard, and failure means a smaller, dumber model.
 
 ## Run
 
